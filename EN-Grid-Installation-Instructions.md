@@ -6,7 +6,7 @@
 
 ## Create a new theme and set up local development
 
-1. Clone the repository to your computer.
+1. Clone the [ENGrid repository](https://github.com/4site-interactive-studios/engrid/) to your computer after optionally creating a branch or fork of it.
 2. Open Terminal and navigate to the cloned repository.
    * In your terminal type `npm install` to install the third-party dependencies for the project.
 3. Duplicate the Starter Theme folder "src > theme > starter"
