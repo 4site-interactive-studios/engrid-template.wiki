@@ -11,7 +11,7 @@
    * In your terminal type `npm install` to install the third-party dependencies for the project.
 3. Duplicate the Starter Theme folder "src > theme > starter"
 4. Rename the duplicated folder. e.g YOURPROJECTNAME
-5. Update package.json `"client": "WHATEVERISHERE"` with YOURPROJECTNAME
+5. Update package.json `"client": "WHATEVERISHERE"` with `YOURPROJECTNAME`
 5. Run `npm run start` to begin live compiling and watch tasks.
    * You can now open http://localhost:8080/ to see the local instance of the project running.
    * If you are using Visual Studio Code you will see an "NPM Scripts" panel in the explorer. From there you can click Start which runs the `npm run start` processes.
