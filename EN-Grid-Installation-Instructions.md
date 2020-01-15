@@ -4,7 +4,7 @@
    * Install with Homebrew via Terminal: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
    * Install with Terminal: `brew install node`
 
-## How to create a new project and develop locally
+## Create a new theme and set up local development
 
 1. Clone the repository to your computer.
 2. Open Terminal and navigate to the cloned repository.
@@ -21,13 +21,13 @@
    * If you are using Visual Studio Code you will see an "NPM Scripts" panel in the explorer. From there you can click Build which runs the `npm run build` processes.
 9. Commit & Push your changes to your repository.
 
-## How to customize branding
+## Customize your theme's branding
 
 1. Adjust the colors on `src/themes/YOURPROJECT/sass/variables.scss`
 2. Adjust the fonts on `src/themes/YOURPROJECT/sass/font.scss`
 3. Adjust the branding on `src/themes/YOURPROJECT/sass/branding.scss`
 
-## How to create a new page layout
+## Add new page layouts to your theme
 
 1. Create your new file in `src/themes/YOURPROJECT/sass/layouts/YOURLAYOUT.scss`
-2. Import your layout SASS file on `src/themes/YOURPROJECT/sass/main.scss`
+2. Import your layout SASS file in `src/themes/YOURPROJECT/sass/main.scss` after the very last line
