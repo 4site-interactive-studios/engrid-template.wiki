@@ -14,11 +14,11 @@
 5. Update package.json `"client": "WHATEVERISHERE"` with `YOURPROJECTNAME`
 6. Run `npm run start` to begin live compiling and watch tasks.
    * You can now open http://localhost:8080/ to see the local instance of the project running.
-   * If you are using Visual Studio Code you will see an "NPM Scripts" panel in the explorer. From there you can click Start which runs the `npm run start` processes.
+   * If you are using Visual Studio Code you will see an "NPM Scripts" panel in the explorer. From there you can click "Start" which runs the `npm run start` processes.
 7. Change anything you want. The assets will get recompiled every time you save.
 8. When you finish, type `CTRL+C` on the terminal to exit the watch task.
 9. When you are finished run `npm run build` to begin build process. This will generate minified assets; a single dist/main.css and dist/main.js file you can add to your Engaging Networks page template. 
-   * If you are using Visual Studio Code you will see an "NPM Scripts" panel in the explorer. From there you can click Build which runs the `npm run build` processes.
+   * If you are using Visual Studio Code you will see an "NPM Scripts" panel in the explorer. From there you can click "Build" which runs the `npm run build` processes.
 10. Commit & Push your changes to your repository.
 11. Update your live Engaging Networks page templates with the minified main.css and main.js assets.
 
