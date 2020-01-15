@@ -1,1 +1,1 @@
-Welcome to the engrid wiki!
+[EN Grid Installation Instructions](https://github.com/4site-interactive-studios/engrid/wiki/EN-Grid-Installation-Instructions)
