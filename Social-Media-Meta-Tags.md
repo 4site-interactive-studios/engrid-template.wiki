@@ -34,7 +34,7 @@ In Engaging Networks, you can insert the "Social Media" widget into a page. This
 
 `<meta property="og:title" content="${page~title}" />`
 
-`<meta property="og:site_name" content=" - Organizational Name" />`
+`<meta property="og:site_name" content="Organizational Name" />`
 
 `<meta property="og:image" content="https://example.org/default-social-share-1200x628.jpg" />`
 
